@@ -1,0 +1,6 @@
+Suppose we take n samples from k populations with the same distribution, and y ̅min and y ̅max are the smallest and largest of these sample means. The range, r, is y ̅max - y ̅min. If f(x) is a PDF of a distribution, and F(x) is the CDF of a distribution, the range distribution of n samples from k populations of a distribution can be calculated. We add the probabilities that, at any u, one average will have the value u, one will have u-r, and all others will have values somewhere between u-r and u.
+g(r;k)=∫_(-∞)^∞▒〖f(u)∙k∙f(u-r)∙(k-1) 〗 [∫_(u-r)^u▒〖f(z)"d" z〗]^(k-2) "d" u
+Integrating the inner PDF gives:
+g(r;k)=k(k-1) ∫_(-∞)^∞▒f(u-r)f(u)  [F(u)-F(u-r)]^(k-2) "d" u
+If S² is the pooled sample variance. The studentized range, q, is defined as:
+q=sqrt()*r/sqrt(2)/S
