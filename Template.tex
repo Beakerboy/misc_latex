@@ -1,0 +1,123 @@
+\documentclass[12pt,letterpaper]{article}
+
+% Geometry: Standard 1-inch margins with a 2-inch top margin on page 1 for County Clerk recording stamps
+\usepackage[top=2in, bottom=1in, left=1in, right=1in]{geometry}
+\usepackage{newtxtext,newtxmath} % Clean Times-style serif font standard for legal instruments
+\usepackage{setspace}
+\usepackage{parskip}
+\usepackage{fancyhdr}
+
+% Page numbering in footer
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\cfoot{\small Page \thepage}
+
+% Custom macro for fill-in blanks
+\newcommand{\blank}[1][2.5in]{\rule[-1pt]{#1}{0.5pt}}
+
+\begin{document}
+
+% Reset top margin to 1 inch for subsequent pages
+\newgeometry{top=1in, bottom=1in, left=1in, right=1in}
+
+\begin{center}
+    {\Large\bfseries DEED OF CONVEYANCE} \\
+    \vspace{0.25em}
+    {\small (General Warranty Deed)}
+\end{center}
+
+\vspace{1em}
+
+\onehalfspacing
+
+\noindent\textbf{THIS DEED OF CONVEYANCE} is made and entered into on this \blank[0.75in] day of \blank[1.25in], 20\blank[0.4in], by and between:
+
+\begin{description}
+    \item[GRANTOR(S):] \textbf{[Full Legal Name(s) and Marital Status]}, of [Mailing Address, City, State, ZIP Code], party of the first part; and
+    \item[GRANTEE(S):] \textbf{[Full Legal Name(s) and Vesting/Tenancy, e.g., as joint tenants with right of survivorship]}, of [Mailing Address, City, State, ZIP Code], party of the second part.
+\end{description}
+
+\noindent\textbf{WITNESSETH:} That for and in consideration of the sum of \textbf{[Written Dollar Amount] Dollars (\$[0.00])}, cash in hand paid, the receipt and sufficiency of which are hereby acknowledged, the Grantor(s) do(es) hereby \textbf{GRANT, BARGAIN, SELL, AND CONVEY} unto the Grantee(s), their heirs, successors, and assigns forever, in fee simple, the following described real estate located in \textbf{[County Name] County, [State]}, to-wit:
+
+\begin{quote}
+    \singlespacing
+    \small
+    [Insert full metes-and-bounds legal description, subdivision lot/block reference, or survey description here.]
+    
+    \vspace{0.5em}
+    \textbf{BEING} the same property conveyed to [Grantor Name(s)] from [Prior Grantor Name(s)], by Deed dated [Date], of record in \textbf{Deed Book [Number], Page [Number]}, in the Office of the Clerk of [County Name] County, [State].
+    
+    \vspace{0.5em}
+    \textbf{Parcel ID / Map Number:} [Insert PVA / Tax Parcel Number]
+\end{quote}
+
+\noindent\textbf{TO HAVE AND TO HOLD} the above-described real estate, together with all improvements, rights, privileges, and appurtenances thereunto belonging, unto the Grantee(s), their heirs, successors, and assigns forever, with \textbf{COVENANTS OF GENERAL WARRANTY}; that the Grantor(s) is/are lawfully seized of said property in fee simple, has/have good right and lawful authority to sell and convey the same, and that said property is free and clear of all liens and encumbrances, except easements and restrictions of record and ad valorem property taxes for the current year, which the Grantee(s) assume(s) and agree(s) to pay.
+
+\vspace{0.75em}
+\noindent\textbf{CONSIDERATION CERTIFICATE:} Pursuant to applicable statutory requirements, the Grantor(s) and Grantee(s) hereby certify, under oath, that the consideration reflected in this Deed is the full and actual consideration paid or to be paid for the property hereby transferred.
+
+\vspace{1em}
+\noindent\textbf{IN TESTIMONY WHEREOF}, the Grantor(s) and Grantee(s) have hereunto subscribed their names on the day and year first above written.
+
+\vspace{2em}
+
+% Signature Block
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{GRANTOR(S):} \\
+    \vspace{1.5em} \\
+    \blank[2.6in] \\
+    {[Typed Name of Grantor 1]} \\
+    \vspace{1.5em} \\
+    \blank[2.6in] \\
+    {[Typed Name of Grantor 2]}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{GRANTEE(S) (Consideration Cert.):} \\
+    \vspace{1.5em} \\
+    \blank[2.6in] \\
+    {[Typed Name of Grantee 1]} \\
+    \vspace{1.5em} \\
+    \blank[2.6in] \\
+    {[Typed Name of Grantee 2]}
+\end{minipage}
+
+\vspace{2em}
+
+% Notary Acknowledgment
+\noindent\textbf{STATE OF \blank[1.5in]} \\
+\noindent\textbf{COUNTY OF \blank[1.5in]}
+
+\noindent The foregoing Deed of Conveyance and Consideration Certificate were subscribed, sworn to, and acknowledged before me on this \blank[0.6in] day of \blank[1.2in], 20\blank[0.4in], by \textbf{[Name(s) of Grantor(s) and Grantee(s)]}.
+
+\vspace{1.5em}
+\noindent
+\begin{minipage}[t]{0.55\textwidth}
+    \blank[2.8in] \\
+    \textbf{Notary Public}, State at Large \\
+    My Commission Expires: \blank[1.2in] \\
+    Notary ID: \blank[1.2in]
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.38\textwidth}
+    \vspace{1em}
+    \textit{[NOTARIAL SEAL]}
+\end{minipage}
+
+\vspace{2em}
+\hrule
+\vspace{0.75em}
+
+% Preparer's Statement & Tax Bill Mailing Address
+\noindent\small
+\textbf{Send Tax Bills To:} [Grantee Name, Mailing Address, City, State, ZIP]
+
+\vspace{0.5em}
+\noindent\textbf{THIS INSTRUMENT PREPARED BY:} \\
+\vspace{1.25em} \\
+\blank[2.8in] \\
+{[Preparer Name, Law Firm/Title, Address, Phone Number]}
+
+\end{document}
