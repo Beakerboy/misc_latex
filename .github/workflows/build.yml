@@ -9,9 +9,9 @@ jobs:
       - name: Compile LaTeX document
         uses: xu-cheng/latex-action@v4
         with:
-          root_file: Deeds/16-582.tex
+          root_file: Deeds/12-574.tex
       - name: Upload PDF file
         uses: actions/upload-artifact@v7
         with:
           name: PDF
-          path: 16-582.pdf
+          path: 12-574.pdf
