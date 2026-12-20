@@ -1,0 +1,125 @@
+\documentclass[12pt,letterpaper]{article}
+
+% Geometry: Standard 1-inch margins with a 2-inch top margin on page 1 for County Clerk recording stamps
+\usepackage[top=2in, bottom=1in, left=1in, right=1in]{geometry}
+\usepackage{newtxtext,newtxmath} % Clean Times-style serif font standard for legal instruments
+\usepackage{setspace}
+\usepackage{parskip}
+\usepackage{fancyhdr}
+
+% Page numbering in footer
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\cfoot{\small Page \thepage}
+
+% Custom macro for fill-in blanks
+\newcommand{\blank}[1][2.5in]{\rule[-1pt]{#1}{0.5pt}}
+
+\begin{document}
+
+% Reset top margin to 1 inch for subsequent pages
+\newgeometry{top=1in, bottom=1in, left=1in, right=1in}
+
+\begin{center}
+    {\Large\bfseries DEED OF CONVEYANCE} \\
+    \vspace{0.25em}
+    {\small (General Warranty Deed)}
+\end{center}
+
+\vspace{1em}
+
+\onehalfspacing
+
+\noindent\textbf{THIS DEED OF CONVEYANCE} made and entered into this 12th day of February, 1925, between Sam Heller and Rosa Heller, his wife, of Denniston, Kentucky, parties of the first part, and Frank Lawson of Denniston, Kentucky, party of the second part.
+
+\noindent\textbf{WITNESSETH:} That the parties of the first part, for and in consideration of the sum of $300.00 — three hundred dollars cash in hand paid, the receipt of which is hereby acknowledged, do hereby sell and convey to the party of the second part, his heirs and assigns, the following described property, to wit:
+
+\begin{quote}
+    \singlespacing
+    \small
+    All that certain parcel or tract of land in Menifee County, Kentucky, and bounded as follows, to wit:
+By beginning on the west side of Myers Fork at a bunch of small Sycamores opposite two Elms.
+Thence South 37 W 36 P to the said stone cliffs on west side of Poplin Branch.
+Thence with the cliffs around head of Poplin Branch to point of cliffs below said Poplin Branch.
+Thence S. 20 E. 30 P. to loose Rock on west Bank of Myers Fork to Frank Lawson upper corner.
+Thence S. 34 E. 25 Poles to said Stone cliffs on East side of Myers Fork Thence with said cliffs up said Stream to set stone at [top] of cliffs. Thence North 37 W 34 P to the Beginning, containing 40 acres, being the same more or less.
+    
+    \vspace{0.5em}
+    \textbf{BEING} the same property conveyed to Sam Helton and Rosa Helton, his wife, by J. B. Yocum by deed of date 19 day of February, 1916, and recorded in Deed Book 5, page 613, Menifee County Clerk's office.
+\end{quote}
+
+\noindent\textbf{TO HAVE AND TO HOLD} the same together with all the appurtenances thereunto belonging unto the party of the second part, his heirs and assigns forever, with covenant of General Warranty of Title.
+
+\vspace{0.75em}
+\noindent\textbf{CONSIDERATION CERTIFICATE:} Pursuant to applicable statutory requirements, the Grantor(s) and Grantee(s) hereby certify, under oath, that the consideration reflected in this Deed is the full and actual consideration paid or to be paid for the property hereby transferred.
+
+\vspace{1em}
+\noindent\textbf{IN TESTIMONY WHEREOF}, the party of the first part have hereunto set his name the day and year aforesaid.
+
+Signatures:
+
+Sam Heller
+
+Rosa Heller
+\vspace{2em}
+
+% Signature Block
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{GRANTOR(S):} \\
+    \vspace{1.5em} \\
+    \blank[2.6in] \\
+    {[Typed Name of Grantor 1]} \\
+    \vspace{1.5em} \\
+    \blank[2.6in] \\
+    {[Typed Name of Grantor 2]}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{GRANTEE(S) (Consideration Cert.):} \\
+    \vspace{1.5em} \\
+    \blank[2.6in] \\
+    {[Typed Name of Grantee 1]} \\
+    \vspace{1.5em} \\
+    \blank[2.6in] \\
+    {[Typed Name of Grantee 2]}
+\end{minipage}
+
+\vspace{2em}
+
+% Notary Acknowledgment
+\noindent\textbf{STATE OF \blank[1.5in]} \\
+\noindent\textbf{COUNTY OF \blank[1.5in]}
+
+\noindent The foregoing Deed of Conveyance and Consideration Certificate were subscribed, sworn to, and acknowledged before me on this \blank[0.6in] day of \blank[1.2in], 20\blank[0.4in], by \textbf{[Name(s) of Grantor(s) and Grantee(s)]}.
+
+\vspace{1.5em}
+\noindent
+\begin{minipage}[t]{0.55\textwidth}
+    \blank[2.8in] \\
+    \textbf{Notary Public}, State at Large \\
+    My Commission Expires: \blank[1.2in] \\
+    Notary ID: \blank[1.2in]
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.38\textwidth}
+    \vspace{1em}
+    \textit{[NOTARIAL SEAL]}
+\end{minipage}
+
+\vspace{2em}
+\hrule
+\vspace{0.75em}
+
+% Preparer's Statement & Tax Bill Mailing Address
+\noindent\small
+\textbf{Send Tax Bills To:} [Grantee Name, Mailing Address, City, State, ZIP]
+
+\vspace{0.5em}
+\noindent\textbf{THIS INSTRUMENT PREPARED BY:} \\
+\vspace{1.25em} \\
+\blank[2.8in] \\
+{[Preparer Name, Law Firm/Title, Address, Phone Number]}
+
+\end{document}
