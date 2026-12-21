@@ -1,0 +1,119 @@
+\documentclass[12pt,letterpaper]{article}
+
+% Geometry: Standard 1-inch margins with a 2-inch top margin on page 1 for County Clerk recording stamps
+\usepackage[top=2in, bottom=1in, left=1in, right=1in]{geometry}
+\usepackage{newtxtext,newtxmath} % Clean Times-style serif font standard for legal instruments
+\usepackage{setspace}
+\usepackage{parskip}
+\usepackage{fancyhdr}
+
+% Page numbering in footer
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\cfoot{\small Page \thepage}
+
+% Custom macro for fill-in blanks
+\newcommand{\blank}[1][2.5in]{\rule[-1pt]{#1}{0.5pt}}
+
+\begin{document}
+
+% Reset top margin to 1 inch for subsequent pages
+\newgeometry{top=1in, bottom=1in, left=1in, right=1in}
+
+\begin{center}
+    {\Large\bfseries DEED OF CONVEYANCE} \\
+    \vspace{0.25em}
+    {\small (General Warranty Deed)}
+\end{center}
+
+\vspace{1em}
+
+\onehalfspacing
+
+\noindent\textbf{THIS DEED OF CONVEYANCE} made and entered into this 8th day of Feby. 1927, between:
+
+\begin{description}
+    \item[GRANTOR(S):] \textbf{Mose Fields and Dealey Fields his wife}, of Scranton, Ky., parties of the first part; and
+    \item[GRANTEE(S):] \textbf{M. H. Fields and Minnie Fields}, of Korea, Ky., parties of the second part.
+\end{description}
+
+\noindent\textbf{WITNESSETH:} That the parties of the first part, for and in consideration of \$200.00 — Two hundred dollars cash in hand paid, the receipt of which is hereby acknowledged, do hereby sell and convey to the parties of the second part, their heirs and assigns, the following described property, towit:
+
+\begin{quote}
+    \singlespacing
+    \small
+    All that certain parcel or tract of land in Menifee County, Ky., and on the waters of the Oak Hollow tributary branch of Myers Fork and known as the Chester Wells and Mary E. Wells farm, and bounded as follows, to wit:
+
+Beginning at a set stone near the branch at the lower end of a garden, thence southward up a hill to a cross (×) mark cut on the cliffs, thence westward and meander of cliffs around the head of the hollow on the tract of land mentioned above to a cross (×) mark cut on the cliffs on the north side of the branch, a corner to Aaron Fields tract of land, thence southward down the hill with the Aaron Fields line to the beginning, containing 75 acres more or less.
+    
+    \vspace{0.5em}
+    \textbf{BEING} the same property conveyed to Dealey Fields by M. H. Fields by deed of date 23rd day of January 1923, and recorded in Will Book A, page 118, Menifee County Clerk's office.
+\end{quote}
+
+\noindent\textbf{TO HAVE AND TO HOLD} the same together with all the appurtenances thereunto belonging unto the parties of the second part, their heirs and assigns forever, with covenant of General Warranty of title.
+
+\vspace{1em}
+\noindent\textbf{IN TESTIMONY WHEREOF}, the parties of the first part has hereunto subscribed their names the day and year aforesaid.
+
+\vspace{2em}
+
+% Signature Block
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{GRANTOR(S):} \\
+    \vspace{1.5em} \\
+    \blank[2.6in] \\
+    {Mose Fields} \\
+    \vspace{1.5em} \\
+    \blank[2.6in] \\
+    {Dealey Fields}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+    \textbf{GRANTEE(S) (Consideration Cert.):} \\
+    \vspace{1.5em} \\
+    \blank[2.6in] \\
+    {[Typed Name of Grantee 1]} \\
+    \vspace{1.5em} \\
+    \blank[2.6in] \\
+    {[Typed Name of Grantee 2]}
+\end{minipage}
+
+\vspace{2em}
+
+% Notary Acknowledgment
+\noindent\textbf{STATE OF \blank[1.5in]} \\
+\noindent\textbf{COUNTY OF \blank[1.5in]}
+
+\noindent The foregoing Deed of Conveyance and Consideration Certificate were subscribed, sworn to, and acknowledged before me on this \blank[0.6in] day of \blank[1.2in], 20\blank[0.4in], by \textbf{[Name(s) of Grantor(s) and Grantee(s)]}.
+
+\vspace{1.5em}
+\noindent
+\begin{minipage}[t]{0.55\textwidth}
+    \blank[2.8in] \\
+    \textbf{Notary Public}, State at Large \\
+    My Commission Expires: \blank[1.2in] \\
+    Notary ID: \blank[1.2in]
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.38\textwidth}
+    \vspace{1em}
+    \textit{[NOTARIAL SEAL]}
+\end{minipage}
+
+\vspace{2em}
+\hrule
+\vspace{0.75em}
+
+% Preparer's Statement & Tax Bill Mailing Address
+\noindent\small
+\textbf{Send Tax Bills To:} [Grantee Name, Mailing Address, City, State, ZIP]
+
+\vspace{0.5em}
+\noindent\textbf{THIS INSTRUMENT PREPARED BY:} \\
+\vspace{1.25em} \\
+\blank[2.8in] \\
+{[Preparer Name, Law Firm/Title, Address, Phone Number]}
+
+\end{document}
